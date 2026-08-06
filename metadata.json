@@ -1,0 +1,6 @@
+{
+  "name": "Akademik Ağ Analizi",
+  "description": "BÖTE ve Eğitim Teknolojileri akademisyenlerinin Lisans, Yüksek Lisans ve Doktora mezuniyet ilişkilerini görselleştiren D3.js interaktif ağ analizi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
